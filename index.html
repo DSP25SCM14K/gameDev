@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dev Kumar - game developer with 8+ years building simulation-driven game systems, AI training arenas, gameplay telemetry, engine prototypes, and production software across Godot, Defold, Panda3D, Solar2D, Stride, and O3DE." />
+  <title>Dev Kumar | Game Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="scanline" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Dev Kumar home">
+      <span>DK</span>
+      <strong>Dev Kumar</strong>
+    </a>
+    <nav aria-label="Primary navigation">
+      <a href="#engines">Engines</a>
+      <a href="#demo">Demo</a>
+      <a href="#pipeline">Pipeline</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero shell">
+      <img class="hero-image" src="assets/game-dev-hero.png" alt="Dark game development command center with AI training arenas, 2D and 3D levels, pathfinding traces, telemetry charts, and editor panels" />
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">Game Developer | AI Training Simulations</p>
+        <h1>Game systems, engine prototypes, and AI-ready simulation worlds.</h1>
+        <p class="hero-copy">
+          I bring 8+ years of game-development-focused engineering across interactive systems, real-time simulations, AI training arenas, gameplay telemetry, backend services, and production tooling.
+        </p>
+        <div class="typed-row" aria-live="polite">
+          <span>Building now</span>
+          <strong id="typed-text">agent behavior arenas</strong>
+        </div>
+        <div class="hero-actions">
+          <a class="primary-action" href="#projects">View Work Samples</a>
+          <a class="ghost-action" href="#demo">Run Demo Preview</a>
+        </div>
+      </div>
+      <div class="metric-strip reveal">
+        <article>
+          <strong data-count="8">8</strong>
+          <span>+ years engineering game-ready interactive systems</span>
+        </article>
+        <article>
+          <strong data-count="6">6</strong>
+          <span>engine families represented in work samples</span>
+        </article>
+        <article>
+          <strong data-count="24">24</strong>
+          <span>telemetry records generated in smoke testing</span>
+        </article>
+        <article>
+          <strong data-count="99.99" data-decimals="2">99.99</strong>
+          <span>% production reliability mindset from platform delivery</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="engines" class="shell section">
+      <div class="section-kicker reveal">Engine Coverage</div>
+      <div class="split-heading reveal">
+        <h2>From lightweight 2D loops to 3D simulation sandboxes.</h2>
+        <p>
+          The work samples show a practical range of game-development surfaces: gameplay loops, AI agents, pathfinding, telemetry, synthetic data, scene scripts, engine project metadata, and production-friendly documentation.
+        </p>
+      </div>
+      <div class="engine-grid">
+        <article class="engine-card reveal">
+          <span>01</span>
+          <h3>Godot</h3>
+          <p>GDScript 2D arena with agents, goals, obstacles, shaped reward, deterministic seed, and JSONL observation export.</p>
+        </article>
+        <article class="engine-card reveal">
+          <span>02</span>
+          <h3>Defold</h3>
+          <p>Lua controller for a deterministic runner that produces compact agent telemetry and reward records.</p>
+        </article>
+        <article class="engine-card reveal">
+          <span>03</span>
+          <h3>Panda3D</h3>
+          <p>Python 3D lab with visible simulation mode plus headless dataset generation for AI workflows.</p>
+        </article>
+        <article class="engine-card reveal">
+          <span>04</span>
+          <h3>Solar2D</h3>
+          <p>Mobile-friendly 2D simulation with tap-to-add obstacles and continuous observation logging.</p>
+        </article>
+        <article class="engine-card reveal">
+          <span>05</span>
+          <h3>Stride/Xenko</h3>
+          <p>C# simulation model and Stride `SyncScript` for 3D agent reward telemetry.</p>
+        </article>
+        <article class="engine-card reveal">
+          <span>06</span>
+          <h3>O3DE</h3>
+          <p>Open 3D Engine component and Lua prototype for entity-driven simulation data capture.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="demo" class="shell section demo-section">
+      <div class="section-kicker reveal">Interactive Preview</div>
+      <div class="split-heading reveal">
+        <h2>Embedded demo: watch agents learn the shape of an arena.</h2>
+        <p>Use this lightweight canvas preview to switch between engine samples and see the same design idea: agent movement, obstacles, reward signals, and telemetry.</p>
+      </div>
+      <div class="demo-panel reveal">
+        <div class="canvas-wrap">
+          <canvas id="arena-canvas" width="900" height="520" aria-label="AI training game arena preview"></canvas>
+          <div class="hud">
+            <span id="active-engine">Godot</span>
+            <strong id="reward-readout">reward 0.00</strong>
+          </div>
+        </div>
+        <aside class="demo-controls">
+          <h3 id="demo-title">Godot Training Arena</h3>
+          <p id="demo-copy">A 2D pathfinding arena with deterministic agents, obstacle avoidance, and JSONL observations.</p>
+          <div class="demo-buttons" id="demo-buttons" aria-label="Choose project demo"></div>
+          <div class="telemetry-card">
+            <span>Telemetry</span>
+            <code id="telemetry-line">{"tick":0,"agent_id":1,"reward":0}</code>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="pipeline" class="shell section diagram-section">
+      <div class="section-kicker reveal">Game AI Pipeline</div>
+      <div class="split-heading reveal">
+        <h2>Design the world, observe the agents, shape the reward, improve the loop.</h2>
+        <p>Game development and AI training meet where simulation rules become measurable records. That is the craft behind these samples.</p>
+      </div>
+      <div class="diagram-panel reveal" aria-label="Game AI training pipeline diagram">
+        <svg viewBox="0 0 1140 520" role="img" aria-labelledby="diagram-title diagram-desc">
+          <title id="diagram-title">Game development AI training pipeline</title>
+          <desc id="diagram-desc">A diagram showing engine prototypes, gameplay loop, agents, telemetry, dataset export, training feedback, and production polish.</desc>
+          <defs>
+            <linearGradient id="flowGradient" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#45d8ff" />
+              <stop offset="38%" stop-color="#57f0a2" />
+              <stop offset="70%" stop-color="#f4bd55" />
+              <stop offset="100%" stop-color="#ff5d57" />
+            </linearGradient>
+            <filter id="glow">
+              <feGaussianBlur stdDeviation="5" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
+          <rect class="diagram-bg" width="1140" height="520" rx="26" />
+          <g class="flow-lines" fill="none" stroke-linecap="round">
+            <path class="flow flow-a" d="M108 160 C250 72, 392 118, 505 230 S680 350, 818 190 S968 122, 1040 204" />
+            <path class="flow flow-b" d="M142 365 C300 300, 420 398, 552 342 S726 248, 890 334 S1018 418, 1044 312" />
+            <path class="flow flow-c" d="M244 150 C218 282, 310 352, 436 372 S620 428, 726 344 S864 224, 998 218" />
+          </g>
+          <g>
+            <foreignObject x="58" y="92" width="255" height="112">
+              <div class="node-card"><span>Engine</span><strong>Prototype world</strong><em>Godot, Defold, Panda3D</em></div>
+            </foreignObject>
+            <foreignObject x="436" y="72" width="255" height="112">
+              <div class="node-card"><span>Gameplay</span><strong>Rules + physics</strong><em>goals, obstacles, movement</em></div>
+            </foreignObject>
+            <foreignObject x="812" y="92" width="255" height="112">
+              <div class="node-card"><span>Agents</span><strong>Behavior loop</strong><em>policy, avoidance, reward</em></div>
+            </foreignObject>
+            <foreignObject x="116" y="320" width="255" height="112">
+              <div class="node-card"><span>Observe</span><strong>Telemetry</strong><em>state, action, outcome</em></div>
+            </foreignObject>
+            <foreignObject x="492" y="334" width="255" height="112">
+              <div class="node-card"><span>Train</span><strong>Dataset export</strong><em>JSONL, evals, replay</em></div>
+            </foreignObject>
+            <foreignObject x="842" y="318" width="255" height="112">
+              <div class="node-card"><span>Polish</span><strong>Iterate the feel</strong><em>difficulty, UX, reliability</em></div>
+            </foreignObject>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <section id="experience" class="shell section experience-section">
+      <div class="section-kicker reveal">Experience</div>
+      <div class="split-heading reveal">
+        <h2>8+ years turning software systems into game-ready simulation thinking.</h2>
+        <p>Professional engineering experience woven into game development: AI agents, real-time product loops, mobile experiences, telemetry, backend services, and production reliability.</p>
+      </div>
+      <div class="timeline">
+        <article class="experience-card reveal">
+          <div class="role-meta">
+            <h3>Sprouts AI</h3>
+            <p>AI Platform Engineer</p>
+            <strong>Chicago, IL | Mar 2025 - Present</strong>
+          </div>
+          <ul>
+            <li>Built production AI-agent workflows that translate naturally into game AI behavior loops: tool use, scheduling logic, candidate-state matching, and feedback-driven orchestration.</li>
+            <li>Designed RAG and embedding-based matching pipelines with reward-like quality signals, useful for building smarter NPC decision support and simulation evaluation.</li>
+            <li>Managed inference reliability, observability, retries, and safety guardrails, bringing a production mindset to AI-driven game systems.</li>
+          </ul>
+        </article>
+        <article class="experience-card reveal">
+          <div class="role-meta">
+            <h3>Resilience Inc</h3>
+            <p>Software Engineer</p>
+            <strong>Chicago, IL | Aug 2023 - Mar 2025</strong>
+          </div>
+          <ul>
+            <li>Shipped mobile-first interactive experiences in React Native, strengthening cross-platform gameplay UI instincts across state, feedback, and engagement loops.</li>
+            <li>Built product analytics and model-evaluation data flows that map directly to telemetry-driven balancing, progression tuning, and player-behavior analysis.</li>
+            <li>Improved frontend/backend performance and CI/CD automation, supporting fast iteration cycles that game teams need.</li>
+          </ul>
+        </article>
+        <article class="experience-card reveal">
+          <div class="role-meta">
+            <h3>Tata Steel</h3>
+            <p>Software Engineer</p>
+            <strong>Apr 2018 - Aug 2023</strong>
+          </div>
+          <ul>
+            <li>Built Android and web applications with structured workflows, player-like progression patterns, training modules, and measurable engagement outcomes.</li>
+            <li>Architected scalable cloud services with high uptime, a useful foundation for multiplayer services, telemetry ingestion, leaderboards, and live operations.</li>
+            <li>Led delivery through SDLC, documentation, monitoring, and incident triage, keeping complex interactive systems stable after release.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="shell section craft-section">
+      <div class="section-kicker reveal">Craft</div>
+      <h2 class="wide-heading reveal">I care about the moment where a simulation starts to feel alive.</h2>
+      <div class="craft-grid">
+        <article class="craft-card reveal">
+          <h3>Readable Systems</h3>
+          <p>Good game code makes behavior inspectable: agents, rewards, telemetry, and debug overlays should explain what the world is doing.</p>
+        </article>
+        <article class="craft-card reveal">
+          <h3>Fast Iteration</h3>
+          <p>Small engine prototypes help test controls, difficulty, and AI behavior quickly before committing to heavy production scope.</p>
+        </article>
+        <article class="craft-card reveal">
+          <h3>Player Feel</h3>
+          <p>Even AI-training arenas need feel: smooth motion, clear goals, readable feedback, and a loop that invites another run.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="shell section projects-section">
+      <div class="section-kicker reveal">Work Samples</div>
+      <div class="split-heading reveal">
+        <h2>Six engine projects built to help train AI through gameplay simulation.</h2>
+        <p>Each work sample includes a source link and an embedded demo-preview link on this page.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card reveal" data-engine="Godot">
+          <span>Godot</span>
+          <h3>AI Godot Training Arena</h3>
+          <p>GDScript 2D navigation arena with obstacle avoidance, shaped rewards, deterministic agents, and JSONL telemetry.</p>
+          <div class="project-links">
+            <a href="https://github.com/DSP25SCM14K/ai-godot-training-arena" target="_blank" rel="noreferrer">Source</a>
+            <a href="#demo" data-jump-demo="Godot">Demo</a>
+          </div>
+        </article>
+        <article class="project-card reveal" data-engine="Defold">
+          <span>Defold</span>
+          <h3>AI Defold Training Runner</h3>
+          <p>Lua-based runner for lightweight state-action-reward records using a compact Defold project structure.</p>
+          <div class="project-links">
+            <a href="https://github.com/DSP25SCM14K/ai-defold-training-runner" target="_blank" rel="noreferrer">Source</a>
+            <a href="#demo" data-jump-demo="Defold">Demo</a>
+          </div>
+        </article>
+        <article class="project-card reveal" data-engine="Panda3D">
+          <span>Panda3D</span>
+          <h3>AI Panda3D Training Lab</h3>
+          <p>Python 3D simulation with visible Panda3D mode and headless JSONL data-generation mode.</p>
+          <div class="project-links">
+            <a href="https://github.com/DSP25SCM14K/ai-panda3d-training-lab" target="_blank" rel="noreferrer">Source</a>
+            <a href="#demo" data-jump-demo="Panda3D">Demo</a>
+          </div>
+        </article>
+        <article class="project-card reveal" data-engine="Solar2D">
+          <span>Solar2D</span>
+          <h3>AI Solar2D Training Sim</h3>
+          <p>Mobile-friendly 2D simulation with tap-to-add obstacles and continuous observation export.</p>
+          <div class="project-links">
+            <a href="https://github.com/DSP25SCM14K/ai-solar2d-training-sim" target="_blank" rel="noreferrer">Source</a>
+            <a href="#demo" data-jump-demo="Solar2D">Demo</a>
+          </div>
+        </article>
+        <article class="project-card reveal" data-engine="Stride">
+          <span>Stride/Xenko</span>
+          <h3>AI Stride Training Arena</h3>
+          <p>C# simulation model and Stride `SyncScript` for agent state, reward, collision, and telemetry logic.</p>
+          <div class="project-links">
+            <a href="https://github.com/DSP25SCM14K/ai-stride-training-arena" target="_blank" rel="noreferrer">Source</a>
+            <a href="#demo" data-jump-demo="Stride">Demo</a>
+          </div>
+        </article>
+        <article class="project-card reveal" data-engine="O3DE">
+          <span>O3DE</span>
+          <h3>AI O3DE Training Sandbox</h3>
+          <p>Open 3D Engine C++ component and Lua prototype for entity-driven training data capture.</p>
+          <div class="project-links">
+            <a href="https://github.com/DSP25SCM14K/ai-o3de-training-sandbox" target="_blank" rel="noreferrer">Source</a>
+            <a href="#demo" data-jump-demo="O3DE">Demo</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="shell section research-section">
+      <div class="section-kicker reveal">Research</div>
+      <div class="split-heading reveal">
+        <h2>Machine-learning foundation behind game AI thinking.</h2>
+        <p>The IEEE recommendation-systems work supports the same instincts used in game AI: representation, evaluation, feature signals, and quality measurement.</p>
+      </div>
+      <div class="research-card reveal">
+        <h3>Comparative Study of Movie Recommendation Systems</h3>
+        <p>Published research using feature engineering and model evaluation across recommendation-system approaches.</p>
+        <div class="project-links">
+          <a href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+          <a href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source</a>
+          <a href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">Certificate</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
